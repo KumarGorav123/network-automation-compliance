@@ -1,0 +1,14 @@
+- name: Set hostname
+  hostname:
+    name: net-node-1
+
+- name: Ensure SSH is installed
+  apt:
+    name: openssh-server
+    state: present
+
+- name: Enable SSH
+  service:
+    name: ssh
+    state: started
+    enabled: yes

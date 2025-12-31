@@ -1,0 +1,5 @@
+- name: Network Base Configuration
+  hosts: network_nodes
+  become: yes
+  roles:
+    - base_config
